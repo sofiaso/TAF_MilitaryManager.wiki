@@ -1,7 +1,7 @@
-**# Test Strategy **
+Test Strategy
 <html>
 <body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+<!--StartFragment--><google-sheets-html-origin><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}-->
 
 Stages | When | Where | How | Responsible persons | Notes
 -- | -- | -- | -- | -- | --
