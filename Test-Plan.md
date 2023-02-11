@@ -5,7 +5,7 @@ To cover the [product](https://github.com/sofiaso/TAF_MilitaryManager/wiki/Milit
 Execute tests corresponding to the product roles and analyze results.
 
 ## Scope
----
+nnn
 
 ## Test Strategy
 See test strategy [here](https://github.com/sofiaso/TAF_MilitaryManager/wiki/Test-Strategy)
@@ -14,7 +14,7 @@ See test strategy [here](https://github.com/sofiaso/TAF_MilitaryManager/wiki/Tes
 Github, VisualStudio 2022, Chrome, Docker
 
 ## Test schedule
----
+nnn
 
-# Acceptance criteria
+## Acceptance criteria
 Test are passed
